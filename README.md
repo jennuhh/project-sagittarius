@@ -34,7 +34,7 @@ The core of this project is a multi-parameter scoring matrix designed to filter 
 
 ## Prior Work
 
-An independent reviewer of this repository identified prior art this project must engage rather than duplicate: **Caballero (2022)** searched Gaia for sun-like stars in the Wow! region (66 candidates, with 2MASS 19281982-2640123 the standout solar analog), and **Perez et al. (2022, RNAAS 6, 197)** followed up with Green Bank and Allen Telescope Array observations of that star, finding nothing. Caballero's headline star sits at ~1,788 light-years, outside this project's parallax window (5 to 50 mas, ~65 to ~650 light-years), and was found without the astrometric quality cuts used here. This project's contribution is the **near field**: the closer, astrometrically robust population the prior search could not see, with the strongest positional candidate 0.031 degrees from a horn inside that regime.
+An independent reviewer of this repository identified prior art this project must engage rather than duplicate: **Caballero (2022)** searched Gaia for sun-like stars in the Wow! region, selecting 66 G- and K-type stars and flagging one, 2MASS 19281982-2640123, as a potential solar twin; **Perez et al. (2022)** followed up with Green Bank and Allen Telescope Array observations of that star, finding nothing. Caballero's headline star sits at ~1,788 light-years, outside this project's parallax window (5 to 50 mas, ~65 to ~650 light-years), and was found without the astrometric quality cuts used here. This project's contribution is the **near field**: the closer, astrometrically robust population the prior search could not see, with the strongest positional candidate 0.031 degrees from a horn inside that regime.
 
 ## Acknowledgments
 
@@ -50,6 +50,7 @@ The foundational logic for **Project Sagittarius** is contained within the follo
 3.  **[Scientific Validity Statement](./Scientific%20Validity%20Statement.md)** – Technical justification of the astrometric methods.
 4.  **[Candidate Ranking Matrix](./Candidate%20Ranking%20Matrix.md)** – Scoring breakdown, with placeholder columns documented.
 5.  **[Candidate Stars Table](./Candidate%20Stars%20Table.md)** – The full 33-star error-box membership list, generated programmatically from the committed CSVs.
+6.  **[References](./References.md)** – Bibliography for prior work and the Wow! coordinate source.
 
 ---
 
