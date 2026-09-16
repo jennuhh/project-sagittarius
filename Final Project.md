@@ -3,6 +3,19 @@
 
 ---
 
+> ## ⚠ Revision Note (September 2026)
+> This working paper predates the September 2026 revision and its quantitative tables are superseded. Independent review of the pipeline identified three methodological corrections, all applied in the repository's committed scripts:
+>
+> 1. **Coordinate frame.** The aim point used B1950 values against ICRS Gaia astrometry. The corrected pipeline uses Ehman's published J2000 horn positions (positive 19h25m31s, negative 19h28m22s, dec -26d57m), which shifts the aim point by 0.785 degrees, about 26 times the largest proper-motion correction in the pool.
+> 2. **Propagation epoch.** The original 324-year rewind (2026 to 1702) applied the light-travel correction twice: a star's apparent position at detection already equals its physical position at emission, so the correct operation is a 38.4-year propagation from Gaia's J2016.0 epoch, which lands on the physical ~1702 field automatically. The committed output is now `stars_position_1977.csv`.
+> 3. **Claim scope.** The +/- 20 arcmin declination uncertainty of the 1977 measurement is ~93 times the largest proper-motion correction in the pool, so no single-star identification at the 0.002-degree scale is supportable. The honest deliverable is a ranked error-box membership list: 33 stars within 0.35 degrees of a horn (11 positive, 22 negative), six passing a main-sequence G/K color-magnitude cut. The previously reported "K-type candidate at 0.002 degrees, 284 ly" is not supported by the committed photometry (the committed CSV gives M_G 12.04, an M dwarf) and is withdrawn.
+>
+> Additionally, the paper does not cite Caballero (2022) (Gaia search for sun-like stars in the Wow! region) or Perez et al. (2022, RNAAS 6, 197) (Breakthrough Listen follow-up, no detection). The revised Abstract, Scientific Validity Statement, and README engage this prior work; the present study's distinguishing regime is the parallax 5 to 50 mas near field with astrometric quality cuts, which excludes the prior headline star (~1,788 ly).
+>
+> The current quantitative results are in the [Candidate Stars Table](./Candidate%20Stars%20Table.md), generated programmatically from the committed CSVs. The body below is retained as the original working paper.
+
+---
+
 ## 1. Introduction
 On August 15, 1977, a narrowband radio signal was detected by the Big Ear radio telescope at Ohio State University, lasting 72 seconds and bearing the now-iconic handwritten annotation **“Wow!”** by astronomer Jerry Ehman. The signal, detected at **1420.456 MHz** (the hydrogen line), exhibited characteristics consistent with an artificial, non-terrestrial origin. 
 
