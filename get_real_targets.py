@@ -1,5 +1,5 @@
 """
-Project Sagittarius — Stage 1: fetch the Gaia DR3 pool around the Wow! position.
+Project Sagittarius -- Stage 1: fetch the Gaia DR3 pool around the Wow! position.
 
 Coordinate frame (verified against Big Ear 30th Anniversary Report / Wikipedia):
   J2000 (ICRS-aligned) horn positions from Ehman's published values:
@@ -14,7 +14,7 @@ Selection:
   - ruwe < 1.4 (well-behaved astrometric solutions)
   - NO artificial row cap: every source meeting the criteria is kept
     (the old TOP 50 ... ORDER BY parallax DESC kept the 50 nearest-to-Earth
-    sources out of ~1,270 in the pool — a selection bias, not a sample).
+    sources out of ~1,270 in the pool -- a selection bias, not a sample).
 
 No astroquery dependency: plain urllib against the ESA Gaia TAP sync endpoint.
 """

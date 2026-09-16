@@ -1,5 +1,5 @@
 """
-Project Sagittarius — Stage 2: propagate stellar positions to the detection epoch.
+Project Sagittarius -- Stage 2: propagate stellar positions to the detection epoch.
 
 WHY 38.4 YEARS AND NOT 324:
 

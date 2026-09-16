@@ -1,10 +1,10 @@
 """
-Project Sagittarius — Stage 3: rank propagated stars against the Wow! error box.
+Project Sagittarius -- Stage 3: rank propagated stars against the Wow! error box.
 
 Frame: everything is J2000/ICRS (Gaia DR3 astrometry is ICRS). The horn
 positions are Ehman's published J2000 values; the old script used values
 matching the B1950 epoch unconverted, a 0.785 deg frame mismatch at the
-Gaia end — about 26x larger than any proper-motion correction applied.
+Gaia end -- about 26x larger than any proper-motion correction applied.
 
 Scoring: spherical separation (the old planar sqrt(dRA^2 + dDec^2) ran
 ~12% high at dec -27 because it omitted the cos(dec) factor on RA).
