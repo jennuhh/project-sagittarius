@@ -1,3 +1,7 @@
+> ⚠️ **2026-11-29 withdrawal notice.** This v1 document predates the honest re-run. The 0.002° offset, the 284 ly distance, the K-type classification of Gaia DR3 ...0288, and the single-bullseye localisation are WITHDRAWN: they are not reproducible from this repository's inputs. See [RE-RUN-REPORT.md](./RE-RUN-REPORT.md) and `sagittarius_v2.py` for the corrected numbers (212 ly is the only measurement-backed distance; both Big Ear horn boxes contain zero stars at 100-300 ly). The document below is kept unedited for the record.
+
+---
+
 # Candidate Discussion & Ranking
 
 Each of the four candidate stars identified within the Wow! Signal cone was evaluated against a multi-factor scoring model. Scores were assigned on a **0–5 scale across seven categories**, representing key attributes for an intentional signal origin.
