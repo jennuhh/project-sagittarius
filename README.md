@@ -2,8 +2,6 @@
 
 ### 🕵️ Why This Project? (A Note from the Lead Researcher)
 
-I am a Psychology student (SUNY Empire) and a systems-builder in the Sims 4 ecosystem. To some, an astronomical "cold case" like the Wow! Signal seems out of my lane. To me, it is the ultimate test of **Pattern Recognition.**
-
 My brain works in timelines, systems, and layers. I don't "move on" from mysteries; I carry them forward and build with them. Whether I am diagnosing a software conflict or a 314-year stellar drift, the goal is the same: **Find the Truth.**
 
 *Project Sagittarius* isn't just about space; it's about applying the precision of a psychological forensic audit to the stars. It's about proving that with the right data (Gaia DR3) and a refusal to accept "placeholder" answers, we can turn a 50-year-old anomaly into a solvable system.
